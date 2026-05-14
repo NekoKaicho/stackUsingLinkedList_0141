@@ -121,5 +121,8 @@ int main()
         default:
             cout << "invalid choice. Try again." << endl;
             break;
+        }
+        cout << endl;
     }
+    return 0;
 }
